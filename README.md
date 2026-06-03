@@ -123,17 +123,14 @@ Open and run world_population_analysis.ipynb
 text
  world-population-analysis/
  
- │
+ │  
  
- ├── world_population_eda_dataset_50_countries.csv  # Raw dataset
+ ├── World Population Exploratory Data Analysis (2020-2025).ipynb 
  
- ├── world_population_analysis.ipynb                # Jupyter notebook with analysis
+ ├── world_population_eda_dataset_50_countries.csv          
  
- ├── cleaned_world_population_analysis.csv          # Cleaned output data
+ └── README.md                                      
  
- ├── README.md                                       # Project documentation
- 
- └── requirements.txt                                # Python dependencies
 
 
 ### 🙏 Acknowledgments
