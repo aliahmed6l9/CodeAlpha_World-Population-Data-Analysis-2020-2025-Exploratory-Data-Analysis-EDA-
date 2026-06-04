@@ -127,7 +127,9 @@ text
  
  ├── World Population Exploratory Data Analysis (2020-2025).ipynb 
  
- ├── world_population_eda_dataset_50_countries.csv          
+ ├── world_population_eda_dataset_50_countries.csv 
+ 
+ ├──Requirement.txt
  
  └── README.md                                      
  
